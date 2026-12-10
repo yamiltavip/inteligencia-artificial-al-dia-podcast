@@ -251,5 +251,28 @@
       "DeepMind mejora algoritmos cuánticos con agentes y verificación formal",
       "MedChemBench evalúa la IA en química medicinal"
     ]
+  },
+  {
+    "numero": 22,
+    "titulo": "Episodio 22: Robots industriales, seguridad en ChatGPT y agentes de programación",
+    "descripcion": "Edición especial de recuperación del 10 de diciembre de 2026. Marc y Clara explican cuatro noticias de inteligencia artificial: 1. Black Forest Labs apuesta por aplicar IA visual a la robótica industrial | 2. OpenAI introduce nuevas intervenciones ante conversaciones con riesgo de violencia | 3. Google amplía Gemini a agentes de programación para clientes AI Ultra elegibles | 4. Meta explica cómo optimiza el consumo energético de sus gafas con IA. Comentario crítico y ejemplos prácticos, distinguiendo anuncios de resultados comprobados. Fuentes: https://www.wired.com/story/black-forest-labs-acquires-mimic-robotics/ ; https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations ; https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/ ; https://engineering.fb.com/2026/12/09/production-engineering/battery-life-engineering-for-ai-glasses/. Marc: es-ES-Chirp3-HD-Puck. Clara: es-ES-Chirp3-HD-Aoede. Voces sintéticas peninsulares con pausas naturales. Duración: 11:07. Escucha y sigue el podcast en Spotify: https://yamiltavip.github.io/inteligencia-artificial-al-dia-podcast/",
+    "fecha": "2026-12-10T08:33:43.657Z",
+    "file": "episodios/episodio_22_1149d88e31b3.mp3",
+    "guid": "urn:inteligencia-artificial-al-dia:episodio:22",
+    "hash": "1149d88e31b3423cddc38e9dd3885bc44c7421e0006d1c073df5294370b498c4",
+    "fuentes": [
+      "https://www.wired.com/story/black-forest-labs-acquires-mimic-robotics/",
+      "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations",
+      "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
+      "https://engineering.fb.com/2026/12/09/production-engineering/battery-life-engineering-for-ai-glasses/"
+    ],
+    "titulares": [
+      "Black Forest Labs apuesta por aplicar IA visual a la robótica industrial",
+      "OpenAI introduce nuevas intervenciones ante conversaciones con riesgo de violencia",
+      "Google amplía Gemini a agentes de programación para clientes AI Ultra elegibles",
+      "Meta explica cómo optimiza el consumo energético de sus gafas con IA"
+    ],
+    "duracionSegundos": 666.768,
+    "duracion": "11:07"
   }
 ]

@@ -19,7 +19,19 @@ Noticias, avances, empresas, herramientas y lo que realmente importa, sin humo y
 <itunes:category text="Technology"/>
 <itunes:image href="https://yamiltavip.github.io/inteligencia-artificial-al-dia-podcast/portada_spotify_original.jpg"/>
 <image><url>https://yamiltavip.github.io/inteligencia-artificial-al-dia-podcast/portada_spotify_original.jpg</url><title>Inteligencia Artificial al día</title><link>https://yamiltavip.github.io/inteligencia-artificial-al-dia-podcast/</link></image>
-<lastBuildDate>Tue, 24 Nov 2026 14:30:03 GMT</lastBuildDate>
+<lastBuildDate>Thu, 10 Dec 2026 08:34:51 GMT</lastBuildDate>
+<item>
+<title>Episodio 22: Robots industriales, seguridad en ChatGPT y agentes de programación</title>
+<description>Edición especial de recuperación del 10 de diciembre de 2026. Marc y Clara explican cuatro noticias de inteligencia artificial: 1. Black Forest Labs apuesta por aplicar IA visual a la robótica industrial | 2. OpenAI introduce nuevas intervenciones ante conversaciones con riesgo de violencia | 3. Google amplía Gemini a agentes de programación para clientes AI Ultra elegibles | 4. Meta explica cómo optimiza el consumo energético de sus gafas con IA. Comentario crítico y ejemplos prácticos, distinguiendo anuncios de resultados comprobados. Fuentes: https://www.wired.com/story/black-forest-labs-acquires-mimic-robotics/ ; https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations ; https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/ ; https://engineering.fb.com/2026/12/09/production-engineering/battery-life-engineering-for-ai-glasses/. Marc: es-ES-Chirp3-HD-Puck. Clara: es-ES-Chirp3-HD-Aoede. Voces sintéticas peninsulares con pausas naturales. Duración: 11:07. Escucha y sigue el podcast en Spotify: https://yamiltavip.github.io/inteligencia-artificial-al-dia-podcast/</description>
+<guid isPermaLink="false">urn:inteligencia-artificial-al-dia:episodio:22</guid>
+<pubDate>Thu, 10 Dec 2026 08:33:43 GMT</pubDate>
+<enclosure url="https://yamiltavip.github.io/inteligencia-artificial-al-dia-podcast/episodios/episodio_22_1149d88e31b3.mp3" length="8002124" type="audio/mpeg"/>
+<itunes:episode>22</itunes:episode>
+<itunes:episodeType>full</itunes:episodeType>
+<itunes:season>1</itunes:season>
+<itunes:explicit>false</itunes:explicit>
+<itunes:duration>11:07</itunes:duration>
+</item>
 <item>
 <title>Episodio 21: OpenAI y Cisco presentan Shirudo para proteger sistemas Linux en funcionamiento</title>
 <description>Esta semana, Marc y Clara comentan 4 noticias de inteligencia artificial: 1. OpenAI y Cisco presentan Shirudo para proteger sistemas Linux en funcionamiento | 2. Google amplía la personalización de la búsqueda con Wallet, Drive y Gemini | 3. DeepMind mejora algoritmos cuánticos con agentes y verificación formal | 4. MedChemBench evalúa la IA en química medicinal. Fuentes: https://openai.com/index/introducing-shirudo ; https://blog.google/products-and-platforms/products/search/google-search-personal-intelligence-apps/ ; https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/ ; https://openai.com/index/introducing-medchembench. Voces sintéticas peninsulares: Marc con es-ES-Chirp3-HD-Puck y Clara con es-ES-Chirp3-HD-Aoede, pausas naturales SSML. Si estas voces no están disponibles, el sistema bloquea la generación en vez de usar otras voces o acentos.</description>
