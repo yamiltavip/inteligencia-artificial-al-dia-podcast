@@ -274,5 +274,20 @@
     ],
     "duracionSegundos": 666.768,
     "duracion": "11:07"
+  },
+  {
+    "numero": 23,
+    "titulo": "Episodio 23: Los asistentes de compra con IA aún tienen dificultades para completar pedidos",
+    "descripcion": "Esta semana, Marc y Clara comentan 4 noticias de inteligencia artificial: 1. Los asistentes de compra con IA aún tienen dificultades para completar pedidos | 2. Meta afronta dificultades para cumplir una meta de capacidad informática | 3. MIT Technology Review anuncia una guía de inteligencia artificial en el trabajo | 4. Deutsche Telekom integra traducción de voz en directo en su red. Fuentes: https://www.theverge.com/report/1054844/agentic-shopping-bots-blockers-capitalism ; https://www.wired.com/story/meta-is-struggling-to-meet-its-own-data-center-targets/ ; https://www.technologyreview.com/2026/12/16/1153290/introducing-ai-work/ ; https://openai.com/business/customer-stories/deutsche-telekom-iaw. Voces sintéticas peninsulares: Marc con es-ES-Chirp3-HD-Puck y Clara con es-ES-Chirp3-HD-Aoede, pausas naturales SSML. Si estas voces no están disponibles, el sistema bloquea la generación en vez de usar otras voces o acentos.",
+    "fecha": "2026-12-16T13:47:38.107Z",
+    "file": "episodios/episodio_23_a26f872126dd.mp3",
+    "guid": "urn:inteligencia-artificial-al-dia:episodio:23",
+    "hash": "a26f872126dd1e1c300730f089363967eb6a6757da0ae92fa6eebf29dc16ca8b",
+    "fuentes": [
+      "https://www.theverge.com/report/1054844/agentic-shopping-bots-blockers-capitalism",
+      "https://www.wired.com/story/meta-is-struggling-to-meet-its-own-data-center-targets/",
+      "https://www.technologyreview.com/2026/12/16/1153290/introducing-ai-work/",
+      "https://openai.com/business/customer-stories/deutsche-telekom-iaw"
+    ]
   }
 ]
