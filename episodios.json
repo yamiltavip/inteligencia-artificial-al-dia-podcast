@@ -304,5 +304,20 @@
       "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/",
       "https://engineering.fb.com/2026/12/21/security/accelerating-metas-migration-to-post-quantum-cryptography/"
     ]
+  },
+  {
+    "numero": 25,
+    "titulo": "Episodio 25: Bringing real-time security oversight to AI agents",
+    "descripcion": "Esta semana, Marc y Clara comentan 4 noticias de inteligencia artificial: 1. Bringing real-time security oversight to AI agents | 2. Google admits AI search is making ‘far fewer people’ visit websites | 3. The Download: The year’s worst tech and biology’s AI reckoning | 4. Audiences Don’t Want AI. Hollywood Should Listen to Them. Fuentes: https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/ ; https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites ; https://www.technologyreview.com/2026/12/22/1154532/the-download-worst-tech-2026-biology-ai-reckoning/ ; https://www.wired.com/story/expired-tired-wired-hollywood-ai/. Voces sintéticas peninsulares: Marc con es-ES-Chirp3-HD-Puck y Clara con es-ES-Chirp3-HD-Aoede, pausas naturales SSML. Si estas voces no están disponibles, el sistema bloquea la generación en vez de usar otras voces o acentos.",
+    "fecha": "2026-12-22T15:27:06.039Z",
+    "file": "episodios/episodio_25_c1d2e62d8b1d.mp3",
+    "guid": "urn:inteligencia-artificial-al-dia:episodio:25",
+    "hash": "c1d2e62d8b1d394a6e3e8485bc8d211a48920e94a7d4ee5edc70b4f58c603f9b",
+    "fuentes": [
+      "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+      "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites",
+      "https://www.technologyreview.com/2026/12/22/1154532/the-download-worst-tech-2026-biology-ai-reckoning/",
+      "https://www.wired.com/story/expired-tired-wired-hollywood-ai/"
+    ]
   }
 ]

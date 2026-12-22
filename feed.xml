@@ -19,7 +19,19 @@ Noticias, avances, empresas, herramientas y lo que realmente importa, sin humo y
 <itunes:category text="Technology"/>
 <itunes:image href="https://yamiltavip.github.io/inteligencia-artificial-al-dia-podcast/portada_spotify_original.jpg"/>
 <image><url>https://yamiltavip.github.io/inteligencia-artificial-al-dia-podcast/portada_spotify_original.jpg</url><title>Inteligencia Artificial al día</title><link>https://yamiltavip.github.io/inteligencia-artificial-al-dia-podcast/</link></image>
-<lastBuildDate>Tue, 22 Dec 2026 07:01:39 GMT</lastBuildDate>
+<lastBuildDate>Tue, 22 Dec 2026 15:27:05 GMT</lastBuildDate>
+<item>
+<title>Episodio 25: Bringing real-time security oversight to AI agents</title>
+<description>Esta semana, Marc y Clara comentan 4 noticias de inteligencia artificial: 1. Bringing real-time security oversight to AI agents | 2. Google admits AI search is making ‘far fewer people’ visit websites | 3. The Download: The year’s worst tech and biology’s AI reckoning | 4. Audiences Don’t Want AI. Hollywood Should Listen to Them. Fuentes: https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/ ; https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites ; https://www.technologyreview.com/2026/12/22/1154532/the-download-worst-tech-2026-biology-ai-reckoning/ ; https://www.wired.com/story/expired-tired-wired-hollywood-ai/. Voces sintéticas peninsulares: Marc con es-ES-Chirp3-HD-Puck y Clara con es-ES-Chirp3-HD-Aoede, pausas naturales SSML. Si estas voces no están disponibles, el sistema bloquea la generación en vez de usar otras voces o acentos.</description>
+<guid isPermaLink="false">urn:inteligencia-artificial-al-dia:episodio:25</guid>
+<pubDate>Tue, 22 Dec 2026 15:27:06 GMT</pubDate>
+<enclosure url="https://yamiltavip.github.io/inteligencia-artificial-al-dia-podcast/episodios/episodio_25_c1d2e62d8b1d.mp3" length="8151020" type="audio/mpeg"/>
+<itunes:episode>25</itunes:episode>
+<itunes:episodeType>full</itunes:episodeType>
+<itunes:season>1</itunes:season>
+<itunes:explicit>false</itunes:explicit>
+
+</item>
 <item>
 <title>Episodio 24: Nvidia scandal propels Congress to crack down on chip exports</title>
 <description>Esta semana, Marc y Clara comentan 4 noticias de inteligencia artificial: 1. Nvidia scandal propels Congress to crack down on chip exports | 2. Congress Just Took the AI Chip War Against China Into Its Own Hands | 3. Why biologists sense an AI reckoning ahead | 4. Accelerating Meta’s Migration to Post-Quantum Cryptography. Fuentes: https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia ; https://www.wired.com/story/congress-just-took-the-ai-chip-war-against-china-into-its-own-hands/ ; https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/ ; https://engineering.fb.com/2026/12/21/security/accelerating-metas-migration-to-post-quantum-cryptography/. Voces sintéticas peninsulares: Marc con es-ES-Chirp3-HD-Puck y Clara con es-ES-Chirp3-HD-Aoede, pausas naturales SSML. Si estas voces no están disponibles, el sistema bloquea la generación en vez de usar otras voces o acentos.</description>
